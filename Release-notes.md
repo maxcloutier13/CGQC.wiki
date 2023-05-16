@@ -1,1 +1,0 @@
-Liste des release notes
