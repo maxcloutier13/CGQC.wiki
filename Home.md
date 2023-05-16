@@ -2,4 +2,3 @@ Le mod CGQC contient plusieurs modifications spécifiques à notre groupe. Ce wi
 
 Vous trouverez plus d'informations dans les sections suivantes:
 * [Features](wiki/Features)
-* [Release Notes](wiki/Release-notes)
