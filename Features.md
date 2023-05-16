@@ -1,1 +1,1 @@
-# Liste des features et explications utiles
+# Liste des features
