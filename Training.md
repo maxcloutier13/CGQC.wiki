@@ -1,4 +1,3 @@
-# Training
 La fonction de base est activable sur l'arsenal MK3. Une fois que c'est fait vous allez avoir une nouvelle ACE Self-Action qui vous donne accès à toutes les fonctionalités de training.
 
 **Quick Heal**
