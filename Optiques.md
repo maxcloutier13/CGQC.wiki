@@ -15,3 +15,7 @@ Scope classique Russe utilisé sur les Dragunovs et SVDs. Très utile pour éval
 **Rangefinder**
 En alignant la forme d'un humain dans la courbe vous pouvez trouver la distance approximative de votre cible. Ici par exemple, une cible à environ 300m. 
 ![enter image description here](https://github.com/maxcloutier13/CGQC/wiki/img/pso_300m.jpg)
+
+### PSO-1M2-1
+Fonctionne de la même façon que la version de base, mais avec un rangefinder conçus pour les engagement à 400m et moins. Beaucoup plus facile d'optenir une distance précise par contre.  Très utile pour un designated marksman et pour les armes à portée plus limitée comme le AS-VAL et le VSS Vintorez. 
+![enter image description here](https://github.com/maxcloutier13/CGQC/wiki/img/pso_1m2_1.jpg)Fonctionne exactement de la même façon que la version de base.
