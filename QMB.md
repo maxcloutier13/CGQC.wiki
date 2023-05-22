@@ -5,7 +5,7 @@ Vous trouverez ici toute l'information nécessaire pour joindre le groupe. Il s'
 
   
 
-## Teamspeak
+## 1 - Teamspeak
 
 ### Installation
 
@@ -53,7 +53,7 @@ Cliquez sur **Apply**
 
 Vous devriez être connectés sur le serveur. Envoyez un message privé à un admin ici ou sur discord pour qu'il vous donne les permissions nécessaires.
 
-## Nom de profil et Rang
+## 2 - Nom de profil et Rang
 
 Votre nom de profil doit contenir l'abbréviation de votre rang ainsi que votre nom de famille. C'est pas obligé d'être votre vrai nom de famille, mais ça doit être un nom "réaliste".
 
@@ -79,7 +79,7 @@ Exemples:
 
   
 
-## Connection Serveur et Mods
+## 3 - Connection Serveur et Mods
 
 Une étape HYPER IMPORTANTE avant de te connecter c'est de désactiver complètement la liste des mods qui sont chargés. Les mods changent un peu d'une mission à l'autre et ça peux causer des problèmes si vous n'avez pas les bons. Le serveur va vous proposer tout ce qu'il vous faut lors de la connection.
 
@@ -125,7 +125,7 @@ Vous pouvez aller dans **Tools->Options->Addons** et vérifier que ACRE2 est bie
 
   
 
-## Options Audio
+## 4 - Options Audio
 
 Une fois dans le jeux, fait
 
@@ -147,7 +147,7 @@ Si vous voyez que vous n'entendez rien pendant la game revenez ici ajuster le vo
 
   
 
-## Keybinds
+## 5 - Keybinds
 
 Il faut enlever quelques keybinds qui entrent en conflits avec certains mods.
 
@@ -166,52 +166,39 @@ Trouve le keybind et clique dessus, puis dans la section de gauche sélectionne 
   
 
 1.  **Catégorie: Common**
-
 Last-Help -> Debind
 
 2.  **Catégorie: Weapons**
-
 Throw -> Debind
 
 3.  **Catégorie: Multiplayer**
-
 Push to Talk -> Debind
 
 4.  **Catégorie: Infantry Movement**
-
 Step-over -> Debind
 
 ### Ajout de keybinds manquants
-
 Clique sur **CONFIGURE ADDONS** pour voir les keybinds de mods.
 
 1.  **Catégorie: ACE Weapons**
-
 Prepare/Change Throwable -> **G**
 
 2.  **Catégorie: ACRE2**
-
 Radio 1 Transmit (PTT1) -> Capslock
-
 Radio 2 Transmit (PTT2) -> Alt + Capslock
-
 Radio 3 Transmit (PTT3) -> Ctrl + Capslock
 
 3.  **Catégorie: Enhanced Movement Reworked**
-
 All-in-one-Actions -> V
 
 4.  **Catégorie: cTab**
-
 Toggle Main Interface -> Ctrl + H
-
 Toggle Secondary Interface -> Shift + H
-
 Toggle Tertiary Interface -> Alt + H
 
   
 
-## ACE Actions vs Scrollwheel
+## 6 - ACE Actions vs Scrollwheel
 
 Il existe 2 façons d'intéragir avec les objets.
 
@@ -245,7 +232,7 @@ Affiche les intéraction avec ton unité. Par exemple: se soigner, changer ses r
 
   
 
-## Premiers Soins
+## 7 - Premiers Soins
 
 ### Menu médical
 
@@ -341,7 +328,7 @@ La première chose à faire est de limiter la perte de sang.
 
   
 
-## Mouvements
+## 8 - Mouvements
 
 Il existe plusieurs positions et types de mouvements qui offrent différentes vitesses de déplacement, fatigue et capacité à engager.
 
@@ -363,7 +350,7 @@ Votre leader va parfois annoncer la position spécifique, mais si vous constatez
 
   
 
-## Radar personnel
+## 9 - Radar personnel
 
 Dans le bas de votre écran vous allez voir le DUI Radar.
 
@@ -375,7 +362,7 @@ Très utile pour vérifier votre positionement par rapport aux autres.
 
   
 
-## Réparation de base
+## 10 - Réparation de base
 
   
 
