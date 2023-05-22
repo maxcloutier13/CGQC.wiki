@@ -5,7 +5,7 @@
 
 Ce mod vous permet de changer dynamiquement votre view distance selon si vous êtes à pied, en véhicule ou dans les airs.
 
-## Contrôles
+**Contrôles**
 
 Commencez par aller dans vos keybinds, assurez vous d'avoir au moins le menu d'accessible. Ça peut être utile d'inclure Increase/Decrease view distance si vous trouvez que vous êtes souvent en train d'ajuster ça.
 
@@ -15,7 +15,7 @@ Commencez par aller dans vos keybinds, assurez vous d'avoir au moins le menu d'a
 
   
 
-## Menu
+**Menu**
 
 Plutôt simple. Ajustez ça à votre goût. Généralement quand on est au sol on a besoin de moins de distance, mais c'est préférable d'avoir un terrain plus complexe. À l'inverse dans les airs c'est bon de voir loin mais les détails du terrain sont moins importants. Trouvez votre sweet spot.
 
