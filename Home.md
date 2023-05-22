@@ -5,3 +5,4 @@ Vous trouverez plus d'informations dans les sections suivantes:
 * [Optiques](wiki/Optiques) - Information sur les divers optiques disponibles et leur usage.
 * [QMB - Formation de base](wiki/QMB) - Information nécessaire pour joindre le groupe
 * [Références](wiki/Références) - Information et tutoriels sur des aspects plus complexes.
+* [Training](wiki/Training) - Information sur toutes les fonctions de training.

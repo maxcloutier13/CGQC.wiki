@@ -55,7 +55,9 @@ Efface et remplace tout vos items.
  * Pilot
  * Recon
 
- 
+## Training mode
+Active les fonctions de training. Voir votre self-action menu pour la suite.
+Plus de détails sur la page [Training](wiki/Training)
 
 # CGQC Perks
 
