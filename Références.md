@@ -11,10 +11,10 @@ Vous pouvez confirmer visuellement que vous êtes connecté en regardant en haut
 
 
 ### Full Functional Crew Station (FFCS)
+Console de contrôle de votre Intercom personnel.
+**`Ace Interaction -> Intercom->Crew->Open`**
 
-`Ace Interaction -> Intercom->Crew->Open`
-
-  
+![Votre console de contrôle d'intercom personnel](https://github.com/maxcloutier13/CGQC/wiki/img/intercom.png)
 
 1. **WORK** - Radio Réception/Transmission
  Permet de transmettre et de recevoir sur le rack correspondant. A = rack1, B = rack2 etc.
@@ -43,24 +43,21 @@ Mute les autres stations pendant que le master parle.
 Baisse automatiquement le volume des transmissions qui viennent de l'extérieur si quelqun est en train de parler sur l'intercom. Affecte toutes les stations. Peux être utile quand le chatter radio n'est pas essentiel et que vous vous concentrez sur le travail d'équipe. TE
 
 ### Indicateurs de connection
+![enter image description here](https://github.com/maxcloutier13/CGQC/wiki/img/itercom_upper.png)
 
 **Crew [R/T]**
-
 *  *****Crew*****: signifie l'intercom d'équipage.
-
 *  ***R***: Recevoir. Permet d'entendre les communication sur l'intercom
-
 *  ***T***: Transmettre. Permet de parler sur l'intercom
 
 **PAX**
 Représente l'intercom des passager. Tu peux te connecter dessus si tu veux communiquer avec les gens derrière. Un des passager peux aussi se connecter sur l'intercom "Crew". Utile pour communiquer entre vous malgré le bruit ambiant.
 
-  
-
 **Rack1/Rack2** 
 Les 2 racks à radio du véhicule.
 
-Donc si je veux utiliser la première radio pour recevoir/transmettre, je met le sélecteur "WORK" sur l'option A. On vois l'option Rack1 s'illuminer et me confirmer que j'ai accès à R/T
+Donc si je veux utiliser la première radio pour recevoir/transmettre, je met le sélecteur "WORK" sur l'option A. On vois l'option Rack1 s'illuminer et me confirmer que j'ai accès à R/T. 
+![enter image description here](https://github.com/maxcloutier13/CGQC/wiki/img/intercom_chA.png)
 
 Vous pouvez aussi aller changer les settings des radios comme d'habitude avec ace interaction, changer les channels ou mettre ça à gauche/droite question de clarifier un peu d'ou viennent les coms.
 
