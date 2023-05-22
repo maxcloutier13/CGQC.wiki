@@ -57,6 +57,7 @@ Représente l'intercom des passager. Tu peux te connecter dessus si tu veux comm
 Les 2 racks à radio du véhicule.
 
 Donc si je veux utiliser la première radio pour recevoir/transmettre, je met le sélecteur "WORK" sur l'option A. On vois l'option Rack1 s'illuminer et me confirmer que j'ai accès à R/T. 
+
 ![enter image description here](https://github.com/maxcloutier13/CGQC/wiki/img/intercom_chA.png)
 
 Vous pouvez aussi aller changer les settings des radios comme d'habitude avec ace interaction, changer les channels ou mettre ça à gauche/droite question de clarifier un peu d'ou viennent les coms.
