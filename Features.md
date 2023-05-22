@@ -20,7 +20,7 @@ Efface et remplace tout vos items.
 
 Un menu self-interaction dynamique avec des options qui vont varier selon votre rôle. Certains perks sont disponibles à tout les joueurs alors que certains sont spécifiques au rôle que vous avez sélectionné dans le Role-Switcher.
 
-## Perks de base
+## Base
 Ces perks sont disponibles pour tout les joueurs.
 
 **Au Repos**
@@ -47,19 +47,19 @@ Ces perks sont disponibles pour tout les joueurs.
 **Check Player**
 * Un tactical mirror. Permet de voir votre unité de l'extérieur pendant 5 secondes.
 
-## Perks de Recon
+## Recon
 **Ghillie Up**
 * Permet de changer votre uniforme pour un ghillie au choix, puis de revenir à votre uniforme de départ. 
 
-## Perks de Pilote
+## Pilote
 **Get Crew**
 * Spawn des unité AI dans les positions de co-pilote et door gunners.
 
-## Perks de Tank Driver
+## Tank Driver
 **Get Driver**
 * Spawn un conducteur AI dans votre véhicule. 
 
-## Perks de Zeus
+## Zeus
 **Briefing**
 * Crée un marqueur sur la position du zeus ainsi qu'une zone de silence autour de lui. Active aussi le mapsharing si il est restreint pour que tout le monde aie les marqueurs de planification.  
 
