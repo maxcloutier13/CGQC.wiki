@@ -3,6 +3,6 @@ Le mod CGQC contient plusieurs modifications spécifiques à notre groupe. Ce wi
 Vous trouverez plus d'informations dans les sections suivantes:
 * [Features](wiki/Features) - Description des différentes fonctionalitées custom de notre mod.
 * [Optiques](wiki/Optiques) - Information sur les divers optiques disponibles et leur usage.
-* [QMB - Formation de base](wiki/QMB) - Information nécessaire pour joindre le groupe
+* [QMB - Formation de base](wiki/QMB-Formation-de-Base) - Information nécessaire pour joindre le groupe
 * [Références](wiki/Références) - Information et tutoriels sur des aspects plus complexes.
 * [Training](wiki/Training) - Information sur toutes les fonctions de training.
