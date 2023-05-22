@@ -165,33 +165,33 @@ Trouve le keybind et clique dessus, puis dans la section de gauche sélectionne 
 
   
 
-1.  **Catégorie: Common**
-Last-Help -> Debind
+**Catégorie: Common** 
+  Last-Help -> Debind
 
-2.  **Catégorie: Weapons**
+**Catégorie: Weapons**
 Throw -> Debind
 
-3.  **Catégorie: Multiplayer**
+**Catégorie: Multiplayer**
 Push to Talk -> Debind
 
-4.  **Catégorie: Infantry Movement**
+**Catégorie: Infantry Movement**
 Step-over -> Debind
 
 ### Ajout de keybinds manquants
 Clique sur **CONFIGURE ADDONS** pour voir les keybinds de mods.
 
-1.  **Catégorie: ACE Weapons**
+ **Catégorie: ACE Weapons**
 Prepare/Change Throwable -> **G**
 
-2.  **Catégorie: ACRE2**
+ **Catégorie: ACRE2**
 Radio 1 Transmit (PTT1) -> Capslock
 Radio 2 Transmit (PTT2) -> Alt + Capslock
 Radio 3 Transmit (PTT3) -> Ctrl + Capslock
 
-3.  **Catégorie: Enhanced Movement Reworked**
+ **Catégorie: Enhanced Movement Reworked**
 All-in-one-Actions -> V
 
-4.  **Catégorie: cTab**
+  **Catégorie: cTab**
 Toggle Main Interface -> Ctrl + H
 Toggle Secondary Interface -> Shift + H
 Toggle Tertiary Interface -> Alt + H
